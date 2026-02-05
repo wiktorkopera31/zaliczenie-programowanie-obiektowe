@@ -1,0 +1,357 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[polish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{times}
+\usepackage{ragged2e}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{float}
+\usepackage{pgfgantt}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% --- KONFIGURACJA SPISU TREŚCI ---
+\usepackage{tocloft}
+\makeatletter
+% Usunąłem linijkę \renewcommand{\cftdot}{}, aby kropki były widoczne
+% Poniższa komenda wymusza kropki również dla sekcji głównych (Section)
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftaftertoctitle}{\thispagestyle{empty}}
+\makeatother
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\pagenumbering{gobble}
+
+% Marginesy
+\geometry{margin=2.5cm}
+
+\begin{document}
+
+% --- STRONA TYTUŁOWA ---
+\begin{titlepage}
+    \begin{flushleft}
+        % Upewnij się, że masz plik logoWSIiZ.PNG w folderze
+        \includegraphics[width=10cm]{logoWSIiZ.PNG}
+        \vspace{1cm}
+    \end{flushleft}
+
+    \begin{flushleft}
+       \hspace{2.2cm} \textbf{\fontsize{16}{19}\selectfont{KOLEGIUM INFORMATYKI STOSOWANEJ}}
+        \vspace{1cm}
+
+        \begin{center}
+\textbf{\fontsize{16}{19}\selectfont Kierunek: \hspace{0.8cm} INFORMATYKA}\\[0.4cm]
+\textbf{\fontsize{16}{19}\selectfont Grupa: \hspace{0.8cm} 3IIZ/2024 L2}
+\end{center}
+    \end{flushleft}
+
+    \begin{center}
+        \vspace{2.5cm}
+        \fontsize{14}{17}\selectfont Wiktor Kopera \\ Nr albumu studenta: w71328 \vspace{1cm}
+
+        \textbf{\textit{\fontsize{20}{24}\selectfont Programowanie Obiektowe}}\\[1cm]
+
+        \fontsize{14}{17}\selectfont
+        Pod kierunkiem: mgr inż. Ewa Zesławska \\[2cm]
+
+        \vspace{2cm}
+
+        \textbf{\fontsize{20}{24}\selectfont PROJEKT}\\[3mm]
+        \textit{\fontsize{14}{17}\selectfont Konsola do zarządzania pojazdami}\\[2cm]
+
+        \textbf{\fontsize{14}{17}\selectfont Rzeszów, 2026}
+    \end{center}
+\end{titlepage}
+
+\newpage\null\thispagestyle{empty}\newpage
+
+% --- SPIS TREŚCI (AUTOMATYCZNY) ---
+\thispagestyle{empty} % Ukrywa numer strony na stronie spisu
+\tableofcontents      % Generuje spis automatycznie
+\newpage
+\pagenumbering{arabic}
+
+% --- SEKCJE ---
+
+\section{Cele i opis projektu}
+Głównym celem niniejszego projektu jest zaprojektowanie i implementacja zaawansowanego systemu konsolowego w języku C\# (platforma .NET 10) do zarządzania flotą pojazdów oraz ewidencjonowania historii napraw i kosztów eksploatacyjnych. Aplikacja została stworzona z myślą o optymalizacji procesów logistycznych, oferując narzędzie do precyzyjnego monitorowania stanu technicznego posiadanych jednostek.
+
+Do szczegółowych celów projektu należą:
+\begin{itemize}
+    \item Stworzenie trwałej i wydajnej warstwa danych opartej na relacyjnej bazie Microsoft SQL Server.
+    \item Implementacja zaawansowanych mechanizmów walidacji, w tym weryfikacji unikalności numerów VIN (zapobieganie duplikatom w bazie) oraz blokady wprowadzania niedozwolonych znaków w menu wyboru.
+    \item Zautomatyzowanie procesu generowania raportów w formacie tekstowym TXT z zachowaniem pełnej czytelności polskich znaków (kodowanie UTF-8).
+    \item Zapewnienie ergonomicznego interfejsu użytkownika (CLI), który dynamicznie dostosowuje dostępne opcje edycji do typu wybranego pojazdu.
+\end{itemize}
+
+Opis systemu obejmuje architekturę obiektową zgodną z zasadami SOLID, w której wykorzystano mechanizmy dziedziczenia i polimorfizmu. Wyróżniono abstrakcyjną klasę bazową oraz podział na \texttt{PojazdSilnikowy} (np. samochody osobowe, ciężarowe) i \texttt{PojazdBezsilnikowy} (przyczepy, naczepy). Dzięki temu rozwiązaniu system automatycznie rozpoznaje, czy dla danego obiektu należy wyświetlać i edytować parametry takie jak ilość miejsc pasażerskich, czy ładowność towarowa.
+
+Dzięki integracji z SQL Server poprzez dedykowaną klasę \texttt{SqlRepository}, system zapewnia wysoką spójność danych oraz odporność na błędy (np. próba edycji nieistniejącego rekordu). Projekt kładzie szczególny nacisk na czytelność prezentowanych danych, oferując widoki tabelaryczne ze szczegółami technicznymi oraz grupowane raporty historii serwisowej.
+\newpage
+\section{Wymagania systemu}
+
+\subsection*{Wymagania funkcjonalne}
+System powinien umożliwiać:
+\begin{itemize}
+    \item Kompleksowe zarządzanie flotą pojazdów poprzez mechanizmy CRUD (dodawanie, edycja, usuwanie) zintegrowane z bazą danych.
+    \item Rejestrację danych podstawowych (marka, model, rok, VIN) oraz parametrów specyficznych dla danego typu pojazdu (ładowność dla ciężarówek/przyczep, ilość miejsc dla aut osobowych).
+    \item Prowadzenie elektronicznej historii serwisowej, uwzględniającej przebieg, koszty napraw oraz daty zdarzeń.
+    \item Monitorowanie bieżącego statusu pojazdów (Wolny, Serwis, Na wyjeździe) z możliwością szybkiej edycji.
+    \item Generowanie czytelnych raportów tekstowych (TXT) z podziałem na poszczególne pojazdy.
+    \item Zaawansowaną walidację danych wejściowych, w tym weryfikację unikalności numeru VIN w bazie danych (zapobieganie duplikatom) oraz blokadę wprowadzania niedozwolonych znaków w menu wyboru.
+\end{itemize}
+
+\subsection*{Wymagania niefunkcjonalne}
+\begin{itemize}
+    \item Aplikacja ma formę programu konsolowego (CLI) działającego w środowisku Windows.
+    \item Trwałość i spójność danych zapewniona jest przez silnik relacyjnej bazy danych Microsoft SQL Server Express.
+    \item Interfejs użytkownika zaprojektowany z naciskiem na ergonomię (inteligentne menu kontekstowe dostosowujące opcje do typu edytowanego pojazdu).
+    \item System wymaga zainstalowanego środowiska uruchomieniowego .NET 10 do poprawnego działania.
+    \item Architektura oprogramowania oparta jest na paradygmacie programowania obiektowego, wykorzystująca dziedziczenie oraz polimorfizm do obsługi zróżnicowanej floty.
+    \item Dostęp do systemu zabezpieczony jest modułem autoryzacji (ekran logowania).
+\end{itemize}
+
+\newpage
+
+\section{Opis struktury projektu}
+
+Poniższe tabele przedstawiają szczegółowe zestawienie wszystkich klas oraz kluczowych metod zaimplementowanych w systemie, odzwierciedlając architekturę aplikacji konsolowej zintegrowanej z bazą danych SQL Server.
+
+\begin{table}[H]
+\centering
+\caption{Pełna struktura klasowa systemu zarządzania flotą}
+\begin{tabular}{|l|p{9cm}|}
+\hline
+\textbf{Klasa / Interfejs} & \textbf{Krótki opis i rola w systemie} \\ \hline
+\texttt{IPojazd.cs} & Interfejs definiujący bazowy kontrakt dla każdego obiektu typu pojazd; zapewnia spójność podstawowych właściwości w całym systemie. \\ \hline
+\texttt{Pojazd.cs} & Główna klasa abstrakcyjna implementująca \texttt{IPojazd}. Przechowuje wspólne atrybuty: \texttt{Id}, \texttt{Marka}, \texttt{Model}, \texttt{RokProdukcji}, \texttt{NumerVIN} oraz \texttt{Status}. Definiuje metodę abstrakcyjną \texttt{PobierzSzczegoly}. \\ \hline
+\texttt{PojazdSilnikowy.cs} & Klasa abstrakcyjna dziedzicząca po \texttt{Pojazd}, rozszerzona o pole specyficzne dla pojazdów z napędem: \texttt{IloscMiejsc}. \\ \hline
+\texttt{PojazdBezsilnikowy.cs} & Klasa dla jednostek takich jak przyczepy; dziedziczy bezpośrednio po \texttt{Pojazd} i wprowadza pole \texttt{Ladownosc\_kg} (zamiast pól silnikowych). \\ \hline
+\texttt{Osobowy.cs} & Konkretna implementacja pojazdu silnikowego; nadpisuje metodę \texttt{PobierzSzczegoly}, zwracając informację o liczbie miejsc pasażerskich. \\ \hline
+\texttt{Ciezarowy.cs} & Klasa dedykowana pojazdom ciężarowym dziedzicząca po \texttt{PojazdSilnikowy}; zawiera dodatkowe pole \texttt{Ladownosc\_kg} oraz implementuje logikę wyświetlania szczegółów transportowych. \\ \hline
+\texttt{SqlRepository.cs} & Warstwa dostępu do danych (DAL); zarządza połączeniem z SQL Server, mapuje wyniki zapytań na odpowiednie typy obiektów (polimorfizm) i obsługuje walidację unikalności VIN. \\ \hline
+\texttt{FileRepository.cs} & Moduł pomocniczy odpowiedzialny za operacje na systemie plików; realizuje eksport raportów stanu floty do formatu TXT. \\ \hline
+\texttt{Program.cs} & Klasa startowa systemu; zawiera pętlę menu, logikę dynamicznego wyświetlania opcji edycji w zależności od typu pojazdu oraz obsługę interfejsu użytkownika. \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Kluczowe metody systemowe i ich funkcjonalność}
+\begin{tabular}{|l|p{9cm}|}
+\hline
+\textbf{Metoda} & \textbf{Opis działania} \\ \hline
+\texttt{PobierzWszystko} & Wykonuje zapytanie SELECT do bazy SQL i mapuje wyniki na listę obiektów odpowiednich klas (\texttt{Osobowy}, \texttt{Ciezarowy} itd.). \\ \hline
+\texttt{DodajPojazd} & Przeprowadza walidację danych (np. numeru VIN oraz roku produkcji) i zapisuje nową jednostkę w relacyjnej bazie danych. \\ \hline
+\texttt{DodajSerwis} & Rejestruje zdarzenie serwisowe w tabeli historii, przypisując koszt, przebieg i opis naprawy do unikalnego identyfikatora pojazdu. \\ \hline
+\texttt{GenerujRaportTXT} & Pobiera dane serwisowe grupując je według pojazdów, a następnie zapisuje sformatowane zestawienie kosztów do pliku zewnętrznego. \\ \hline
+\texttt{ZalogujUzytkownika} & Weryfikuje dane uwierzytelniające operatora przed przyznaniem dostępu do panelu zarządzania flotą. \\ \hline
+\texttt{EdytujStatus} & Aktualizuje w bazie danych bieżący stan pojazdu (np. zmiana z statusu "Wolny" na "Serwis" lub "W trasie"). \\ \hline
+\end{tabular}
+\end{table}
+
+\newpage
+
+\begin{figure}[H]
+    \centering
+    % Upewnij się, że masz plik o nazwie Diagram bez tytułu.drawio.png w folderze
+    \includegraphics[width=0.8\linewidth]{Untitled diagram-2026-02-05-115728.png}
+    \caption{Diagram klas systemu zarządzania flotą pojazdów (UML)}
+    \label{fig:diagram_uml}
+\end{figure}
+
+
+
+Diagram klas przedstawia podstawową strukturę hierarchii obiektowej
+systemu „Konsola do zarządzania pojazdami”. Centralnym elementem modelu
+jest klasa bazowa \textbf{Pojazd}, która definiuje wspólne cechy wszystkich
+obiektów reprezentujących pojazdy w systemie.
+
+Klasa \textbf{PojazdSilnikowy} dziedziczy po klasie \textbf{Pojazd} i
+stanowi rozszerzenie modelu o pojazdy wyposażone w napęd. Na jej podstawie
+zostały zdefiniowane klasy konkretne \textbf{Osobowy} oraz
+\textbf{Ciezarowy}, które reprezentują różne typy pojazdów silnikowych
+i umożliwiają dalsze różnicowanie ich właściwości oraz zachowań.
+
+Równolegle w strukturze systemu występuje klasa \textbf{PojazdBezsilnikowy},
+która również dziedziczy po klasie \textbf{Pojazd}. Umożliwia ona obsługę
+pojazdów niewyposażonych w silnik, takich jak przyczepy lub naczepy,
+zapewniając spójność modelu danych oraz możliwość wspólnej ewidencji
+wszystkich typów pojazdów.
+
+Zastosowane relacje dziedziczenia pozwalają na wykorzystanie mechanizmu
+polimorfizmu oraz ułatwiają rozbudowę systemu o kolejne typy pojazdów
+bez konieczności modyfikowania istniejącej struktury klas. Diagram
+odzwierciedla czytelny i logiczny podział odpowiedzialności pomiędzy
+poszczególnymi klasami modelu.
+
+\newpage
+\section{Harmonogram realizacji projektu}
+
+Proces tworzenia systemu został rozplanowany na okres sześciu tygodni, co pozwoliło na zachowanie pełnej kontroli nad jakością kodu oraz poprawnością integracji z bazą danych SQL Server. Poniżej przedstawiono graficzny harmonogram realizacji poszczególnych zadań (Wykres Gantta).
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{Zrzut ekranu 2026-02-05 132345.png}
+\begin{figure}
+        
+    \end{figure}
+        \caption{Harmonogram realizacji projektu (Wykres Gantta)}
+    \label{fig:gantt_chart}
+\end{figure}
+% -------------------------------------------
+
+\vspace{0.5cm}
+
+\section{Prezentacja warstwy użytkowej projektu}
+
+Na poniższych zrzutach ekranu z konsoli systemu zarządzania flotą przedstawiono działanie menu głównego oraz kluczowe funkcjonalności systemu, takie jak dodawanie pojazdów, edycja statusów oraz generowanie raportów.
+
+% --- OBRAZEK 1 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{image.png} % Podmień nazwę pliku
+    \caption{Logowanie do systemu (login i hasło są widoczne dla wygody prezentacji}
+\end{figure}
+
+% --- OBRAZEK 2 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 125828.png} % Podmień nazwę pliku
+    \caption{Menu główne }
+\end{figure}
+
+% --- OBRAZEK 3 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 125932.png} % Podmień nazwę pliku
+    \caption{Proces dodawania nowego pojazdu, po kliknieciu F wyświetlają sie opcje z menu FLOTA}
+\end{figure}
+
+% --- OBRAZEK 4 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130052.png} % Podmień nazwę pliku
+    \caption{Wprowadzanie szczegółowych danych pojazdu }
+\end{figure}
+
+% --- OBRAZEK 5 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 131335.png} % Podmień nazwę pliku
+    \caption{Mechanizm walidacji – komunikat błędu przy niepoprawnych danych}
+\end{figure}
+
+% --- OBRAZEK 6 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130256.png} % Podmień nazwę pliku
+    \caption{Edycja pojazdu po wybraniu numeru ID}
+\end{figure}
+
+% --- OBRAZEK 7 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130524.png} % Podmień nazwę pliku
+    \caption{Po zmianie danych wyświetla sie komunikat z aktualizacja}
+\end{figure}
+
+% --- OBRAZEK 8 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130655.png} % Podmień nazwę pliku
+    \caption{Zmiana statusu pojazdu (np. wysłanie w trasę lub do serwisu)}
+\end{figure}
+
+% --- OBRAZEK 9 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130816.png} % Podmień nazwę pliku
+    \caption{Usuwanie pojazdu z bazy danych}
+\end{figure}
+
+% --- OBRAZEK 10 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 130942.png} % Podmień nazwę pliku
+    \caption{Menu serwisowe}
+\end{figure}
+
+% --- OBRAZEK 11 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 131003.png} % Podmień nazwę pliku
+    \caption{Nowy wpis o serwisie}
+\end{figure}
+
+% --- OBRAZEK 12 ---
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 120016.png} % Podmień nazwę pliku
+    \caption{Próba wpisania błędnego ID}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 131035.png} % Podmień nazwę pliku
+    \caption{Możliwość edycji wpisu wybranej usterki}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 121653.png} % Podmień nazwę pliku
+    \caption{Raporty w TXT}
+\end{figure}
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 120436.png} % Podmień nazwę pliku
+    \caption{Wyświetlenie wszystkich wpisów serwisowych}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 120443.png} % Podmień nazwę pliku
+    \caption{Menu eksportu floty pojazdów}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 120452.png} % Podmień nazwę pliku
+    \caption{Eksport danych o flocie pojazdów}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Zrzut ekranu 2026-02-05 121653.png} % Podmień nazwę pliku
+    \caption{Eksport danych do txt kosztów serwisu}
+\end{figure}
+
+\section{Podsumowanie}
+W ramach projektu zaprojektowano i zaimplementowano system informatyczny w języku C\#, służący do kompleksowego zarządzania flotą pojazdów oraz ewidencjonowania historii serwisowej, zintegrowany z relacyjną bazą danych Microsoft SQL Server.
+
+Kluczowym elementem architektury oprogramowania jest zastosowanie trójwarstwowej hierarchii klas opartej na paradygmacie programowania obiektowego. Wyróżnienie abstrakcyjnej klasy bazowej \texttt{Pojazd} oraz klas pośrednich (\texttt{PojazdSilnikowy}, \texttt{PojazdBezsilnikowy}) pozwoliło na elastyczne odwzorowanie rzeczywistych cech różnych środków transportu. Wykorzystanie mechanizmu polimorfizmu oraz metod wirtualnych umożliwiło dynamiczne prezentowanie szczegółowych parametrów (takich jak ładowność czy ilość miejsc) w zależności od typu obiektu, bez konieczności powielania kodu.
+
+Za istotne wyzwanie projektowe uznano zapewnienie integralności danych na poziomie aplikacji i bazy danych. Zrealizowano to poprzez implementację autorskiej obsługi wyjątków \texttt{SqlException}, która skutecznie zapobiega duplikacji numerów VIN oraz informuje użytkownika o błędach w sposób czytelny. Dodatkowo, system wyposażono w kontekstowe menu edycji, które dynamicznie dostosowuje dostępne pola formularza do typu edytowanego pojazdu, co znacząco poprawia ergonomię pracy.
+
+Przeprowadzone testy funkcjonalne potwierdziły stabilność rozwiązania oraz poprawność działania modułów CRUD (Create, Read, Update, Delete). W ramach dalszego rozwoju systemu planowana jest migracja interfejsu konsolowego do graficznego środowiska WPF (Windows Presentation Foundation) oraz rozbudowa modułu raportowania o analizę kosztów eksploatacji floty w ujęciu czasowym.
+
+\section{Spis rysunków i tabeli}
+\listoffigures
+\listoftables
+
+\section{Bibliografia}
+\noindent [1] Dokumentacja techniczna Microsoft C\# i SQL Server. \\
+\noindent [2] Materiały dydaktyczne dotyczące programowania obiektowego.
+
+\end{document}

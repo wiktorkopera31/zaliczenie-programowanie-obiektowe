@@ -1,0 +1,39 @@
+Instrukcja instalacji i konfiguracji środowiska
+
+1. Wymagania wstępne W celu poprawnego uruchomienia aplikacji FlotaPojazdów wymagane jest następujące środowisko programowe:
+
+System operacyjny: Microsoft Windows 10/11.
+
+Środowisko IDE: Visual Studio 2022 (z workloadem .NET Desktop Development).
+
+Serwer bazy danych: Microsoft SQL Server Express (wersja 2019 lub nowsza).
+
+Narzędzie zarządzające: SQL Server Management Studio (SSMS).
+
+
+
+2. Inicjalizacja bazy danych Aplikacja wymaga utworzenia struktury tabel oraz zasilenia ich danymi wstępnymi. W katalogu głównym projektu znajduje się plik skryptu SQL (script.sql).
+
+Należy uruchomić oprogramowanie SQL Server Management Studio i połączyć się z lokalną instancją serwera.
+
+Z poziomu menu File -> Open należy wczytać dostarczony skrypt SQL.
+
+Wykonanie skryptu (przycisk Execute) spowoduje utworzenie bazy danych o nazwie FlotaPojazdow wraz z wymaganymi relacjami i rekordami testowymi.
+
+
+
+3. Konfiguracja parametrów połączenia (Connection String) Ze względu na specyfikę połączenia lokalnego, wymagana jest aktualizacja ciągu połączeniowego w kodzie źródłowym aplikacji przed jej kompilacją.
+
+W projekcie Visual Studio należy otworzyć plik SqlRepository.cs (warstwa dostępu do danych).
+
+W zmiennej connString należy podmienić wartość parametru Server= na nazwę lokalnej instancji SQL Server (np. Server=.\SQLEXPRESS lub nazwa komputera). Nazwę tę można odczytać w oknie logowania programu SSMS.
+
+
+
+4. Uruchomienie i weryfikacja Po skonfigurowaniu połączenia należy skompilować i uruchomić projekt (klawisz F5). Prawidłowe działanie systemu potwierdza pojawienie się ekranu logowania.
+
+Dane testowe konta administratora:
+
+Login: admin
+
+Hasło: admin123

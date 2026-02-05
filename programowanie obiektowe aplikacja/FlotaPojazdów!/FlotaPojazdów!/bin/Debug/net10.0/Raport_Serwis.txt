@@ -1,0 +1,24 @@
+﻿
+POJAZD: Fiat Ducato (VIN: ZFA1234567890678F)
+15.01.2024 |    30000 km |    4500,00 zł | Naprawa blacharska po stłuczce
+
+POJAZD: Ford Transit (VIN: WF01234567890GHI3)
+20.11.2023 |   200000 km |     300,00 zł | Kalibracja tachografu
+
+POJAZD: Mercedes Sprinter (VIN: WDB1234567890123A)
+20.01.2024 |   125000 km |    2500,00 zł | Awaria skrzyni biegów
+2.11.2023 |   120000 km |     600,00 zł | Wymiana klocków hamulcowych
+
+POJAZD: Scania R450 (VIN: YS21234567890012D)
+3.02.2024 |   150000 km |     150,00 zł | Diagnostyka silnika (Check Engine)
+
+POJAZD: Schmitz Cargobull (VIN: SKB1234567890STU7)
+30.10.2023 |    50000 km |     550,00 zł | Wymiana łożysk
+
+POJAZD: Skoda Octavia (VIN: TMB1234567890DEF2)
+10.09.2023 |    60000 km |     200,00 zł | Wymiana opon na zimowe
+
+POJAZD: Volvo FH16 (VIN: YV11234567890MNO5)
+5.02.2026 |   200000 km |    1200,00 zł | Rorząd
+1.02.2024 |    85000 km |     850,00 zł | Wymiana reflektora przód
+5.12.2023 |    80000 km |    1200,00 zł | Przegląd okresowy

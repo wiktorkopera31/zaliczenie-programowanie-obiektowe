@@ -1,0 +1,88 @@
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfoInputs.cache
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfo.cs
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.CoreCompileInputs.cache
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.AssemblyReference.cache
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.exe
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.deps.json
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.runtimeconfig.json
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPoj.1161E5FA.Up2Date
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\refint\FlotaPojazdów!.dll
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.genruntimeconfig.cache
+C:\Users\wikto\source\repos\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\ref\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.exe
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.deps.json
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.runtimeconfig.json
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.AssemblyReference.cache
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfoInputs.cache
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfo.cs
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.CoreCompileInputs.cache
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPoj.1161E5FA.Up2Date
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\refint\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.genruntimeconfig.cache
+C:\Users\wikto\Desktop\projekt\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\ref\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.exe
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.deps.json
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.runtimeconfig.json
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.AssemblyReference.cache
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfoInputs.cache
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfo.cs
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.CoreCompileInputs.cache
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPoj.1161E5FA.Up2Date
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\refint\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.genruntimeconfig.cache
+C:\Users\wikto\Desktop\projekt kopia\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\ref\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.exe
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.deps.json
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.runtimeconfig.json
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.AssemblyReference.cache
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfoInputs.cache
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.AssemblyInfo.cs
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.csproj.CoreCompileInputs.cache
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPoj.1161E5FA.Up2Date
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\refint\FlotaPojazdów!.dll
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.pdb
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\FlotaPojazdów!.genruntimeconfig.cache
+C:\Users\wikto\Desktop\programowanie obiektowe aplikacja\FlotaPojazdów!\FlotaPojazdów!\obj\Debug\net10.0\ref\FlotaPojazdów!.dll

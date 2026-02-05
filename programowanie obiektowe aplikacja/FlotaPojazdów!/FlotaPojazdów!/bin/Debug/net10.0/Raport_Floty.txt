@@ -1,0 +1,14 @@
+﻿RAPORT FLOTY - 05.02.2026
+2    | Volvo        | FH16         | YV11234567890MNO5 | Serwis
+3    | Mercedes     | Sprinter     | WDB1234567890123A | Serwis
+4    | Skoda        | Octavia      | TMB1234567890DEF2 | Na wyjezdzie
+5    | Ford         | Transit      | WF01234567890GHI3 | Wolny
+6    | Kia          | Ceed         | U5Y1234567890PQR6 | Wolny
+7    | Schmitz      | Cargobull    | SKB1234567890STU7 | Wolny
+8    | BMW          | Seria 3      | WBA1234567890YZ09 | Wolny
+9    | Audi         | A4           | WAU1234567890456B | Serwis
+10   | Scania       | R450         | YS21234567890012D | Na wyjezdzie
+11   | Opel         | Astra        | W0L1234567890345E | Wolny
+12   | Fiat         | Ducato       | ZFA1234567890678F | Serwis
+13   | Peugeot      | 308          | VF31234567890901G | Wolny
+14   | Nissan       | Qashqai      | SJN1234567890234H | Wolny
